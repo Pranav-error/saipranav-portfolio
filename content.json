@@ -652,11 +652,11 @@
     },
     {
       "role": "Open Source Contributor",
-      "company": "PostgreSQL ecosystem (pgmoneta, pgagroal, pgexporter, pgvictoria, pgmoneta_ext), cisys, orangu, GRASS GIS, GNU Radio, orangu, creature-hq, JabRef, kubernetes/website, vitess, billetsys, flux2, source-controller",
+      "company": "PostgreSQL ecosystem (pgmoneta, pgagroal, pgexporter, pgvictoria, pgmoneta_ext, pgopr, pgopr-images), cisys, orangu, GRASS GIS, GNU Radio, orangu, vitess, creature-hq, JabRef, kubernetes/website, billetsys, flux2, source-controller",
       "period": "Aug 2026 – PRESENT",
       "color": "green",
       "points": [
-        "245+ patches merged across 17 upstream projects — pgmoneta (137), pgagroal (24), pgexporter (21), pgvictoria (20), cisys (8), orangu (8), GRASS GIS (6), GNU Radio (4), orangu (4), creature-hq (3), JabRef (3), pgmoneta_ext (3), kubernetes/website (2), vitess (2), billetsys (1), flux2 (1), source-controller (1) — with 110+ more under review.",
+        "250+ patches merged across 19 upstream projects — pgmoneta (137), pgagroal (24), pgexporter (21), pgvictoria (20), cisys (8), orangu (8), GRASS GIS (6), GNU Radio (4), orangu (4), vitess (4), creature-hq (3), JabRef (3), pgmoneta_ext (3), kubernetes/website (2), pgopr (2), billetsys (1), flux2 (1), pgopr-images (1), source-controller (1) — with 70+ more under review.",
         "Found and fixed memory-safety defects in C — a stack-buffer overflow from an unbounded strcat, unchecked realloc crashes, freed-pointer reuse and fd leaks — and stabilized flaky CI tests in GNU Radio and JabRef.",
         "Security fix (in review) in interviewstreet/hiring-agent (7k★, HackerRank OSS): closed a prompt-injection hole where PDF resumes hid LLM-manipulating text in background-coloured ink."
       ]
@@ -715,8 +715,8 @@
       "emoji": "🐘",
       "category": "OPEN SOURCE",
       "color": "green",
-      "title": "245+ Merged Upstream Patches",
-      "description": "Patches merged into pgmoneta, pgagroal, pgexporter, pgvictoria, GRASS GIS, GNU Radio, JabRef and kubernetes/website — mostly C memory-safety and correctness fixes, with 110+ more in review.",
+      "title": "250+ Merged Upstream Patches",
+      "description": "Patches merged into pgmoneta, pgagroal, pgexporter, pgvictoria, GRASS GIS, GNU Radio, JabRef and kubernetes/website — mostly C memory-safety and correctness fixes, with 70+ more in review.",
       "date": "Aug 2026 – Present"
     },
     {
